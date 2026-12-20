@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Clean Operational Dark Palette (Deep Slate + High-Contrast Amber/Orange) -->
+    <color name="bg">#0B1120</color>
+    <color name="surface">#111827</color>
+    <color name="surface_alt">#1E293B</color>
+    <color name="primary">#FB923C</color>
+    <color name="primary_dark">#F97316</color>
+    <color name="primary_soft">#26FB923C</color>
+    <color name="text">#F8FAFC</color>
+    <color name="muted">#94A3B8</color>
+    <color name="success">#4ADE80</color>
+    <color name="success_soft">#14532D</color>
+    <color name="danger">#F87171</color>
+    <color name="danger_soft">#7F1D1D</color>
+    <color name="warning">#FBBF24</color>
+    <color name="warning_soft">#78350F</color>
+    <color name="border">#273449</color>
+    <color name="nav_bg">#111827</color>
+    <color name="nav_inactive">#94A3B8</color>
+</resources>

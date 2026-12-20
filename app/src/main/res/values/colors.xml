@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Clean Operational Light Palette (WCAG AA/AAA Compliant) -->
+    <color name="bg">#F4F6F9</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_alt">#F1F5F9</color>
+    <color name="primary">#D9480F</color>
+    <color name="primary_dark">#B93809</color>
+    <color name="primary_soft">#FFF4ED</color>
+    <color name="text">#0F172A</color>
+    <color name="muted">#475569</color>
+    <color name="success">#15803D</color>
+    <color name="success_soft">#DCFCE7</color>
+    <color name="danger">#B91C1C</color>
+    <color name="danger_soft">#FEE2E2</color>
+    <color name="warning">#B45309</color>
+    <color name="warning_soft">#FEF3C7</color>
+    <color name="border">#E2E8F0</color>
+    <color name="nav_bg">#FFFFFF</color>
+    <color name="nav_inactive">#64748B</color>
+</resources>
